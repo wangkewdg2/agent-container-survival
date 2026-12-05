@@ -1,0 +1,13 @@
+{
+  "id": "example-job",
+  "description": "Render a long video; result is output.mp4 in the job dir",
+  "resume_cmd": "cd $HOME/jobs/example && ./run.sh --resume",
+  "proc_pattern": "jobs/example/run\\.sh",
+  "heartbeat_file": "$HOME/jobs/example/heartbeat",
+  "heartbeat_max_age_secs": 600,
+  "done_check": "test -s $HOME/jobs/example/output.mp4",
+  "delivered": false,
+  "auto_retry": true,
+  "max_retries": 3,
+  "attempts": 0
+}
